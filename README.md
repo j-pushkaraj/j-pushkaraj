@@ -183,14 +183,16 @@ developer:
 
 <br /><br />
 
-<!-- GitHub Streak & Profile Summary Cards -->
+<!-- GitHub Profile Details & Contribution Graph (Verified Tokyonight Suite) -->
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=j-pushkaraj&theme=tokyonight" width="96%" alt="GitHub Profile Details & Contribution Graph" />
+
+<br />
+
+<!-- GitHub Stats & Top Languages Cards -->
 <p>
-  <img src="https://streak-stats.demolab.com?user=j-pushkaraj&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F59E0B&currStreakLabel=34D399" height="175" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=j-pushkaraj&theme=tokyonight" height="175" alt="GitHub Stats" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=j-pushkaraj&theme=tokyonight" height="175" alt="Top Languages" />
 </p>
-
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=j-pushkaraj&bg_color=0D1117&color=38BDF8&line=818CF8&point=34D399&area=true&area_color=1E293B&hide_border=true&custom_title=Contribution%20Velocity" width="96%" alt="GitHub Activity Graph" />
 
 <br /><br />
 
