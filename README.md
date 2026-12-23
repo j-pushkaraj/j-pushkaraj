@@ -1,23 +1,26 @@
 <div align="center">
 
-<!-- Minimalist Matte-Obsidian Animated Hero -->
-<img src="./assets/header.svg" width="100%" alt="Pushkaraj Joshi — Software Engineer" />
+<!-- Luxury-Tech Matte-Obsidian Animated Hero (Orbital Rings + Circuit Data Pulses + Platinum Shimmer) -->
+<img src="./assets/header.svg?v=3" width="100%" alt="Pushkaraj Joshi — Software Engineer" />
 
-<br />
+<!-- Restrained Monospace Animated Subtitle -->
+<a href="https://github.com/j-pushkaraj">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3400&pause=1300&color=CBD5E1&center=true&vCenter=true&width=760&height=34&lines=Designing+resilient+full-stack+systems+%26+applied+AI;Python+%C2%B7+Java+21+%C2%B7+Vue+3+%C2%B7+PyTorch+%C2%B7+Apache+Spark+%C2%B7+Azure;Clean+architecture.+Measurable+reliability.+Quiet+craft." alt="Engineering Tagline" />
+</a>
 
-<!-- Subtle Monochromatic Contact & Profile Metrics -->
+<!-- Subtle Monochromatic Contact & Live Profile Metrics -->
 <p>
   <a href="mailto:j.pushkaraj12@gmail.com">
     <img src="https://img.shields.io/badge/Email-j.pushkaraj12%40gmail.com-111827?style=flat-square&logo=gmail&logoColor=E2E8F0&labelColor=090A0F" alt="Email" />
   </a>
   <a href="https://github.com/j-pushkaraj?tab=repositories">
-    <img src="https://img.shields.io/badge/Portfolio-Repositories-111827?style=flat-square&logo=github&logoColor=E2E8F0&labelColor=090A0F" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Portfolio-21%20Public%20Repos-111827?style=flat-square&logo=github&logoColor=E2E8F0&labelColor=090A0F" alt="Repositories" />
   </a>
   <img src="https://img.shields.io/github/followers/j-pushkaraj?label=Followers&style=flat-square&color=1E293B&labelColor=090A0F" alt="Followers" />
   <img src="https://img.shields.io/github/stars/j-pushkaraj?affiliations=OWNER&label=Stars&style=flat-square&color=1E293B&labelColor=090A0F" alt="Stars" />
 </p>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./assets/divider.svg?v=3" width="100%" alt="" />
 
 </div>
 
@@ -25,35 +28,11 @@
 
 Software engineer focused on building clean, production-oriented systems across **applied AI**, **full-stack web platforms**, **enterprise Java backends**, and **cloud data pipelines**. I value thoughtful architecture, measurable reliability, and software that feels effortless to use.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><code>01 / APPLIED AI &amp; VISION</code></sub><br />
-      <strong>Computer Vision &amp; Local LLMs</strong>
-      <p>Real-time YOLOv8 &amp; MediaPipe proctoring, PaDiM ResNet one-class anomaly inspection, MiDaS depth mapping, and privacy-first Ollama workflows.</p>
-    </td>
-    <td width="50%" valign="top">
-      <sub><code>02 / FULL-STACK ARCHITECTURE</code></sub><br />
-      <strong>Modern Web &amp; Async Systems</strong>
-      <p>Vue 3 + Vite SPAs paired with Flask REST &amp; JWT APIs, Redis caching layers, Celery background workers, and clean relational schemas.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <sub><code>03 / ENTERPRISE BACKEND</code></sub><br />
-      <strong>Java &amp; Concurrent Engineering</strong>
-      <p>Spring Boot 3, Hibernate/JPA, JPMS modular architectures, ForkJoinPool parallel processing, Guice DI, and rigorous JUnit 5 / SpotBugs quality gates.</p>
-    </td>
-    <td width="50%" valign="top">
-      <sub><code>04 / DATA &amp; CLOUD</code></sub><br />
-      <strong>Distributed Analytics &amp; Azure</strong>
-      <p>HDFS-layered Apache Spark statistical pipelines, Z-score clinical profiling, and Azure App Service / Entra ID SSO / Azure SQL deployments.</p>
-    </td>
-  </tr>
-</table>
-
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <!-- Bespoke Luxury-Techy Animated 4-Module Telemetry Deck -->
+  <img src="./assets/telemetry.svg?v=3" width="100%" alt="Engineering Focus Domains" />
+  <br /><br />
+  <img src="./assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 ### Selected Work
@@ -126,7 +105,7 @@ Software engineer focused on building clean, production-oriented systems across 
 </details>
 
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 ### Core Stack
@@ -137,14 +116,14 @@ Software engineer focused on building clean, production-oriented systems across 
     <img src="https://skillicons.dev/icons?i=python,java,js,flask,spring,vue,vite,tailwind,mysql,sqlite,redis,azure,docker,git,maven,opencv,pytorch&perline=17&theme=dark" alt="Core Stack" />
   </a>
   <br /><br />
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="./assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 ### Activity & Metrics
 
 <div align="center">
 
-<!-- Minimalist Contribution Snake -->
+<!-- Automated Animated Contribution Snake -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/output/github-contribution-grid-snake.svg" />
@@ -153,7 +132,7 @@ Software engineer focused on building clean, production-oriented systems across 
 
 <br /><br />
 
-<!-- Understated Native GitHub Dark Analytics Cards -->
+<!-- Native GitHub Dark Analytics Suite -->
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=j-pushkaraj&theme=github_dark" width="96%" alt="Profile Summary" />
 
 <br />
@@ -165,7 +144,7 @@ Software engineer focused on building clean, production-oriented systems across 
 
 <br />
 
-<!-- Minimalist Matte-Obsidian Footer -->
-<img src="./assets/footer.svg" width="100%" alt="Pushkaraj Joshi" />
+<!-- Animated Matte-Obsidian Horizon Footer -->
+<img src="./assets/footer.svg?v=3" width="100%" alt="Pushkaraj Joshi" />
 
 </div>

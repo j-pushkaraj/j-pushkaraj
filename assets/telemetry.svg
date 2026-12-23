@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="1200" height="176" role="img" aria-label="Engineering Focus Domains">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D14" />
+      <stop offset="100%" stop-color="#101420" />
+    </linearGradient>
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.08" />
+    </linearGradient>
+    <linearGradient id="scanCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="scanIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .idx { font-family: 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace; font-size: 10.5px; font-weight: 600; fill: #64748B; letter-spacing: 1.8px; }
+      .hd { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 16.5px; font-weight: 650; fill: #F8FAFC; }
+      .bd { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif; font-size: 12.5px; fill: #94A3B8; }
+      .tag { font-family: 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace; font-size: 10.5px; fill: #CBD5E1; }
+      @keyframes blinkSoft { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.25; } }
+      .d1 { animation: blinkSoft 3s ease-in-out infinite; }
+      .d2 { animation: blinkSoft 3s ease-in-out infinite 0.7s; }
+      .d3 { animation: blinkSoft 3s ease-in-out infinite 1.4s; }
+      .d4 { animation: blinkSoft 3s ease-in-out infinite 2.1s; }
+    </style>
+  </defs>
+
+  <!-- Card 01: Applied AI & Vision -->
+  <g transform="translate(0, 4)">
+    <rect x="0.5" y="0.5" width="286" height="168" rx="14" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1" />
+    <rect x="18" y="0.5" width="84" height="1.5" fill="url(#scanCyan)">
+      <animate attributeName="x" values="18;184;18" dur="7s" repeatCount="indefinite" />
+    </rect>
+    <circle class="d1" cx="264" cy="24" r="3" fill="#38BDF8" />
+    <text x="20" y="28" class="idx">01 / APPLIED AI</text>
+    <text x="20" y="58" class="hd">Vision &amp; Local LLMs</text>
+    <text x="20" y="84" class="bd">YOLOv8 &amp; MediaPipe proctoring,</text>
+    <text x="20" y="103" class="bd">PaDiM anomaly &amp; MiDaS depth,</text>
+    <text x="20" y="122" class="bd">privacy-first Ollama engines.</text>
+    <text x="20" y="150" class="tag">PyTorch · OpenCV · Gemini</text>
+  </g>
+
+  <!-- Card 02: Full-Stack Web -->
+  <g transform="translate(304, 4)">
+    <rect x="0.5" y="0.5" width="286" height="168" rx="14" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1" />
+    <rect x="18" y="0.5" width="84" height="1.5" fill="url(#scanIndigo)">
+      <animate attributeName="x" values="184;18;184" dur="7.6s" repeatCount="indefinite" />
+    </rect>
+    <circle class="d2" cx="264" cy="24" r="3" fill="#818CF8" />
+    <text x="20" y="28" class="idx">02 / FULL-STACK</text>
+    <text x="20" y="58" class="hd">Async Web Systems</text>
+    <text x="20" y="84" class="bd">Vue 3 + Vite SPAs backed by</text>
+    <text x="20" y="103" class="bd">Flask JWT APIs, Redis caching,</text>
+    <text x="20" y="122" class="bd">and Celery worker pipelines.</text>
+    <text x="20" y="150" class="tag">Vue 3 · Flask · Redis · Celery</text>
+  </g>
+
+  <!-- Card 03: Enterprise Java -->
+  <g transform="translate(608, 4)">
+    <rect x="0.5" y="0.5" width="286" height="168" rx="14" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1" />
+    <rect x="18" y="0.5" width="84" height="1.5" fill="url(#scanCyan)">
+      <animate attributeName="x" values="18;184;18" dur="8.2s" repeatCount="indefinite" />
+    </rect>
+    <circle class="d3" cx="264" cy="24" r="3" fill="#A78BFA" />
+    <text x="20" y="28" class="idx">03 / ENTERPRISE</text>
+    <text x="20" y="58" class="hd">Java &amp; Concurrency</text>
+    <text x="20" y="84" class="bd">Spring Boot 3, Hibernate/JPA,</text>
+    <text x="20" y="103" class="bd">JPMS modules, ForkJoinPool,</text>
+    <text x="20" y="122" class="bd">and 100% JaCoCo test suites.</text>
+    <text x="20" y="150" class="tag">Java 21 · Spring · Guice · Maven</text>
+  </g>
+
+  <!-- Card 04: Data & Cloud -->
+  <g transform="translate(912, 4)">
+    <rect x="0.5" y="0.5" width="286" height="168" rx="14" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1" />
+    <rect x="18" y="0.5" width="84" height="1.5" fill="url(#scanIndigo)">
+      <animate attributeName="x" values="184;18;184" dur="8.8s" repeatCount="indefinite" />
+    </rect>
+    <circle class="d4" cx="264" cy="24" r="3" fill="#34D399" />
+    <text x="20" y="28" class="idx">04 / DATA &amp; CLOUD</text>
+    <text x="20" y="58" class="hd">Spark &amp; Azure Cloud</text>
+    <text x="20" y="84" class="bd">HDFS-layered PySpark analytics,</text>
+    <text x="20" y="103" class="bd">clinical Z-score profiling, and</text>
+    <text x="20" y="122" class="bd">Azure App Service + Entra SSO.</text>
+    <text x="20" y="150" class="tag">PySpark · Hadoop · Azure SQL</text>
+  </g>
+</svg>
