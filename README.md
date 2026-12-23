@@ -10,11 +10,19 @@
 
 <!-- Subtle Monochromatic Contact & Live Profile Metrics -->
 <p>
+  <a href="https://www.linkedin.com/in/pushkaraj-joshi-39069028b/">
+    <img src="https://img.shields.io/badge/LinkedIn-Pushkaraj%20Joshi-111827?style=flat-square&logo=linkedin&logoColor=E2E8F0&labelColor=090A0F" alt="LinkedIn" />
+  </a>
+  <a href="https://www.kaggle.com/pushkaraj12joshi">
+    <img src="https://img.shields.io/badge/Kaggle-pushkaraj12joshi-111827?style=flat-square&logo=kaggle&logoColor=E2E8F0&labelColor=090A0F" alt="Kaggle" />
+  </a>
   <a href="mailto:j.pushkaraj12@gmail.com">
     <img src="https://img.shields.io/badge/Email-j.pushkaraj12%40gmail.com-111827?style=flat-square&logo=gmail&logoColor=E2E8F0&labelColor=090A0F" alt="Email" />
   </a>
+</p>
+<p>
   <a href="https://github.com/j-pushkaraj?tab=repositories">
-    <img src="https://img.shields.io/badge/Portfolio-21%20Public%20Repos-111827?style=flat-square&logo=github&logoColor=E2E8F0&labelColor=090A0F" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Portfolio-21%20Public%20Repos-1E293B?style=flat-square&logo=github&logoColor=E2E8F0&labelColor=090A0F" alt="Repositories" />
   </a>
   <img src="https://img.shields.io/github/followers/j-pushkaraj?label=Followers&style=flat-square&color=1E293B&labelColor=090A0F" alt="Followers" />
   <img src="https://img.shields.io/github/stars/j-pushkaraj?affiliations=OWNER&label=Stars&style=flat-square&color=1E293B&labelColor=090A0F" alt="Stars" />
